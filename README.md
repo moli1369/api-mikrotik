@@ -88,6 +88,8 @@ Automatisiert Compliance mit Sicherheitsrichtlinien
 
 Skaliert Sicherheit über gesamte Netzwerkinfrastruktur
 
+---------------
+
 فارسی 
 اسکریپت امنیتی اتوماتیک برای روترهای میکروتیک
 ابزار حرفه‌ای اتوماسیون امنیت شبکه
