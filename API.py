@@ -13,7 +13,7 @@ port = 56988  # API Port
 new_ssh_port = '1478'
 new_winbox_port = '2080'
 new_port_api = '1479'
-allowed_ips = '185.129.200.170,185.129.200.171'
+allowed_ips = '127.0.0.0,192.168.10.10'
 
 # Users to be checked
 user_to_disable_or_remove = 'user remove or disable'
